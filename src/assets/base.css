@@ -1,0 +1,46 @@
+:root {
+  --color-page: #171821;
+  --color-surface: #1d1e28;
+  --color-surface-strong: #232532;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-heading: #f4f5fb;
+  --color-text: #c7cada;
+  --color-muted: #8c90a8;
+  --color-placeholder: #70748d;
+  --color-accent: #49c5b6;
+  --color-accent-strong: #35a99b;
+  --color-accent-contrast: #10211f;
+  --color-success: #68d391;
+  --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.38);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top center, rgba(73, 197, 182, 0.08), transparent 28%),
+    linear-gradient(180deg, #161721 0%, #171821 100%);
+  line-height: 1.5;
+  font-family:
+    'Segoe UI',
+    Tahoma,
+    Geneva,
+    Verdana,
+    sans-serif;
+  font-size: 16px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font: inherit;
+}
